@@ -1,0 +1,5 @@
+Year,Dom_Pax_Growth,Dom_Freight_Growth,Intl_Pax_Growth,Intl_Freight_Growth,Data_Note,Comparison_Valid
+2022,,,,,Complete,Valid
+2023,31.6392034376636,14.101627347386318,46.68016605716884,8.86491397661531,Complete,Valid
+2024,5.982983262838073,9.290043484742853,20.8852624875764,6.7420008895038315,Missing May (month 5) data,Caution -- incomplete data affects growth calculation
+2025,-6.423053799486237,0.7877821451216312,-6.913848117673169,-12.152982726546998,Data available for months 1–10 only; Data available for Q1–Q3 only,Caution -- incomplete data affects growth calculation

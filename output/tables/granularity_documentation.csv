@@ -1,0 +1,7 @@
+Comparison,Domestic_Granularity,International_Granularity,Valid,Reason
+Domestic vs International -- Yearly Totals,Monthly,Quarterly,Yes,"Both sum to the same calendar year, so yearly totals are comparable."
+Domestic vs International -- Monthly Trends,Monthly,Quarterly,No,International data is quarterly; monthly breakdown unavailable.
+Year-over-Year Growth (Complete Years),Monthly,Quarterly,Yes,Growth can be compared at yearly level for complete years.
+Year-over-Year Growth (Incomplete Years),Monthly,Quarterly,Caution,"Incomplete years (2024 missing May domestic, 2025 partial) will understate totals and distort growth rates."
+Domestic 2022–2023 vs 2024–2025,Monthly (both),N/A,Yes,Both periods use monthly data from verified-compatible sources.
+Route-level Passenger Comparison (Dom vs Intl),Monthly,Quarterly,No,Domestic routes are Indian cities; international are foreign cities. Route-level cross-comparison is meaningless.
